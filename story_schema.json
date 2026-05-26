@@ -1,0 +1,36 @@
+{
+  "epic": {
+    "title": "User Notifications",
+    "summary": "Test user notifications functionality for the user notifications feature.",
+    "success_criteria": [
+      "Send an email notification with a subject 'New Comment Created' and body 'User: [username] - Date: [date]' for each new comment created within the last 24 hours.",
+      "Verify that the notification is sent successfully to the user's inbox."
+    ],
+    "out_of_scope": [],
+    "dependencies": [
+      "notifications"
+    ],
+    "open_questions": []
+  },
+  "features": [
+    {
+      "title": "Test User Notifications",
+      "summary": "Description of test user notifications functionality.",
+      "acceptance_criteria": [
+        "Send an email notification with a subject 'New Comment Created' and body 'User: [username] - Date: [date]' for each new comment created within the last 24 hours. Verify that the notification is sent successfully to the user's inbox."
+      ],
+      "stories": [
+        {
+          "id": "F1-S1",
+          "as_a": "A user",
+          "i_want": "I want to receive notifications when a new comment is created.",
+          "so_that": "So that I can stay informed about recent changes in our system.",
+          "acceptance_criteria": [],
+          "rejection_criteria": [],
+          "scope": [],
+          "design_reference": null
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+[
+  {"id": "1", "title": "Scaffold project layout: pyproject.toml/requirements, app package, README", "status": "done", "assignee": "backend"},
+  {"id": "2", "title": "Implement Comment model, in-memory store, and POST /comments endpoint", "status": "done", "assignee": "backend"},
+  {"id": "3", "title": "Implement notification service that sends email-style notifications for comments in the last 24h, including the /notifications/send-recent endpoint", "status": "done", "assignee": "backend"},
+  {"id": "4", "title": "Unit tests for the notification service and comments store", "status": "done", "assignee": "backend"},
+  {"id": "5", "title": "Integration tests for the /comments and /notifications endpoints via FastAPI TestClient", "status": "done", "assignee": "integration"}
+]
